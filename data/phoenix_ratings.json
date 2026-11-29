@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T10:13:18.019Z",
+  "updatedAt": "2026-11-29T15:27:22.938Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -613,11 +613,11 @@
         "cardAtBind": "TERRY",
         "cSeq": "2191560",
         "homeShop": "Jack Bar",
-        "webrate": "9.60",
+        "webrate": "9.63",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.58",
-        "mpr": "2.32",
+        "ppd": "19.68",
+        "mpr": "2.31",
         "source": "myinfo"
       },
       "九紋龍": {
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "13.57",
+        "webrate": "13.64",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "24.72",
-        "mpr": "2.84",
+        "ppd": "24.67",
+        "mpr": "2.87",
         "source": "myinfo"
       }
     }
