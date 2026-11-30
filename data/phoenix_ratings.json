@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:27:22.938Z",
+  "updatedAt": "2026-11-30T11:28:05.840Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -115,7 +115,7 @@
         "cardAtBind": "蘋什麼",
         "cSeq": "3030769",
         "homeShop": "鈴洛奇冷飲室",
-        "webrate": "6.61",
+        "webrate": "6.64",
         "level": 6,
         "icon": "images/rating30/6.webp",
         "ppd": null,
@@ -324,10 +324,10 @@
         "cardAtBind": "本寶寶叫龍飛昀",
         "cSeq": "3033072",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.23",
+        "webrate": "14.06",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.25",
+        "ppd": "25.88",
         "mpr": "2.85",
         "source": "myinfo"
       },
@@ -437,11 +437,11 @@
         "cardAtBind": "大陰毛癢",
         "cSeq": "1854018",
         "homeShop": "Jack Bar",
-        "webrate": "7.19",
+        "webrate": "7.26",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "16.38",
-        "mpr": "1.83",
+        "ppd": "16.49",
+        "mpr": "1.84",
         "source": "myinfo"
       },
       "小胖": {
@@ -537,13 +537,13 @@
         "cardAtBind": "女繩",
         "cSeq": "3067661",
         "homeShop": "Jack Bar",
-        "webrate": "5.18",
-        "level": 5,
-        "icon": "images/rating30/5.webp",
+        "webrate": "4.88",
+        "level": 4,
+        "icon": "images/rating30/4.webp",
         "ppd": null,
         "mpr": null,
         "profileHidden": true,
-        "source": "index"
+        "source": "ranking"
       }
     },
     "傑克黑桃": {
@@ -613,10 +613,10 @@
         "cardAtBind": "TERRY",
         "cSeq": "2191560",
         "homeShop": "Jack Bar",
-        "webrate": "9.63",
+        "webrate": "9.58",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.68",
+        "ppd": "19.59",
         "mpr": "2.31",
         "source": "myinfo"
       },
@@ -650,7 +650,7 @@
         "cardAtBind": "大冰奶",
         "cSeq": "3074156",
         "homeShop": "Jack Bar",
-        "webrate": "7.27",
+        "webrate": "7.41",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "13.64",
+        "webrate": "13.55",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "24.67",
-        "mpr": "2.87",
+        "ppd": "24.18",
+        "mpr": "2.91",
         "source": "myinfo"
       }
     }
