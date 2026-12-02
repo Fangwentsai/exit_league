@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:06:25.129Z",
+  "updatedAt": "2026-12-02T02:07:04.019Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -130,10 +130,10 @@
         "cardAtBind": "逃生入口 LUCAS",
         "cSeq": "2448246",
         "homeShop": "逃生入口 Bar",
-        "webrate": "9.21",
+        "webrate": "9.17",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "20.01",
+        "ppd": "19.93",
         "mpr": "2.04",
         "source": "myinfo"
       },
@@ -142,10 +142,10 @@
         "cardAtBind": "您好，敝姓周👍👍",
         "cSeq": "2512040",
         "homeShop": "逃生入口 Bar",
-        "webrate": "16.19",
+        "webrate": "16.17",
         "level": 16,
         "icon": "images/rating30/16.webp",
-        "ppd": "27.36",
+        "ppd": "27.31",
         "mpr": "3.33",
         "source": "myinfo"
       },
@@ -178,10 +178,10 @@
         "cardAtBind": "☜亞利安☞",
         "cSeq": "2460412",
         "homeShop": "酌燒 串燒酒食",
-        "webrate": "6.33",
+        "webrate": "6.39",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "15.65",
+        "ppd": "15.77",
         "mpr": "1.81",
         "source": "myinfo"
       },
@@ -286,11 +286,11 @@
         "cardAtBind": "阿潘o",
         "cSeq": "1875967",
         "homeShop": "逃生入口 Bar",
-        "webrate": "14.34",
+        "webrate": "14.35",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "25.88",
-        "mpr": "2.96",
+        "ppd": "25.85",
+        "mpr": "2.97",
         "source": "myinfo"
       },
       "阿廷": {
@@ -713,10 +713,10 @@
         "cardAtBind": "公鏢打帽子",
         "cSeq": "1586585",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.90",
+        "webrate": "11.89",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.35",
+        "ppd": "22.34",
         "mpr": "2.68",
         "source": "myinfo"
       }
