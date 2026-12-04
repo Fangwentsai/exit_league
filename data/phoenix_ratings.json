@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:04:20.690Z",
+  "updatedAt": "2026-12-04T14:41:40.083Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -90,7 +90,7 @@
         "card": "廢物小姐",
         "cardAtBind": "廢物小姐",
         "cSeq": "2858329",
-        "homeShop": "藍白拖 Bar",
+        "homeShop": "逃生入口 Bar",
         "webrate": "6.92",
         "level": 6,
         "icon": "images/rating30/6.webp",
@@ -103,11 +103,11 @@
         "cardAtBind": "9527",
         "cSeq": "2889575",
         "homeShop": "藍白拖 Bar",
-        "webrate": "9.83",
+        "webrate": "9.80",
         "level": 9,
         "icon": "images/rating30/9.webp",
         "ppd": "20.26",
-        "mpr": "2.22",
+        "mpr": "2.21",
         "source": "myinfo"
       },
       "蘋果": {
@@ -178,10 +178,10 @@
         "cardAtBind": "☜亞利安☞",
         "cSeq": "2460412",
         "homeShop": "酌燒 串燒酒食",
-        "webrate": "6.39",
+        "webrate": "6.27",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "15.77",
+        "ppd": "15.57",
         "mpr": "1.81",
         "source": "myinfo"
       },
@@ -190,11 +190,11 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.94",
+        "webrate": "8.88",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "19.34",
-        "mpr": "2.06",
+        "ppd": "19.28",
+        "mpr": "2.05",
         "source": "myinfo"
       },
       "阿樂": {
@@ -576,13 +576,13 @@
         "cardAtBind": "霸告",
         "cSeq": "3125225",
         "homeShop": "Jack Bar",
-        "webrate": "7.34",
+        "webrate": "7.77",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
         "mpr": null,
         "profileHidden": true,
-        "source": "index"
+        "source": "ranking"
       },
       "小郭": {
         "card": "E6孤獨傲鷹",
@@ -601,10 +601,10 @@
         "cardAtBind": "今晚打老虎",
         "cSeq": "2783625",
         "homeShop": "Jack Bar",
-        "webrate": "7.87",
+        "webrate": "7.82",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "17.93",
+        "ppd": "17.85",
         "mpr": "1.91",
         "source": "myinfo"
       },
@@ -613,10 +613,10 @@
         "cardAtBind": "TERRY",
         "cSeq": "2191560",
         "homeShop": "Jack Bar",
-        "webrate": "9.83",
+        "webrate": "9.88",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.90",
+        "ppd": "19.99",
         "mpr": "2.35",
         "source": "myinfo"
       },
@@ -650,7 +650,7 @@
         "cardAtBind": "大冰奶",
         "cSeq": "3074156",
         "homeShop": "Jack Bar",
-        "webrate": "7.41",
+        "webrate": "7.37",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
