@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:34:39.783Z",
+  "updatedAt": "2026-12-05T15:30:13.146Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,10 +43,10 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.49",
+        "webrate": "11.47",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.31",
+        "ppd": "22.27",
         "mpr": "2.49",
         "source": "myinfo"
       },
@@ -130,11 +130,11 @@
         "cardAtBind": "逃生入口 LUCAS",
         "cSeq": "2448246",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.97",
+        "webrate": "8.77",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "19.88",
-        "mpr": "1.97",
+        "ppd": "19.58",
+        "mpr": "1.95",
         "source": "myinfo"
       },
       "小倫": {
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.18",
+        "webrate": "14.21",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "25.15",
-        "mpr": "3.02",
+        "ppd": "25.38",
+        "mpr": "2.99",
         "source": "myinfo"
       },
       "宏哥": {
@@ -348,10 +348,10 @@
         "cardAtBind": "矮油這麽帥的混血兒",
         "cSeq": "2686250",
         "homeShop": "NO.5 Bar",
-        "webrate": "10.99",
+        "webrate": "10.91",
         "level": 10,
         "icon": "images/rating30/10.webp",
-        "ppd": "21.99",
+        "ppd": "21.87",
         "mpr": "2.45",
         "source": "myinfo"
       }
@@ -613,10 +613,10 @@
         "cardAtBind": "TERRY",
         "cSeq": "2191560",
         "homeShop": "Jack Bar",
-        "webrate": "9.75",
+        "webrate": "9.81",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.74",
+        "ppd": "19.86",
         "mpr": "2.35",
         "source": "myinfo"
       },
@@ -638,11 +638,11 @@
         "cardAtBind": "地獄專員-阿瑞",
         "cSeq": "2767928",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.41",
+        "webrate": "14.28",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.00",
-        "mpr": "3.00",
+        "ppd": "26.01",
+        "mpr": "2.93",
         "source": "myinfo"
       },
       "肥肥": {
@@ -675,7 +675,7 @@
         "cardAtBind": "打標靠賽",
         "cSeq": "3020436",
         "homeShop": "Jack Bar",
-        "webrate": "8.28",
+        "webrate": "8.05",
         "level": 8,
         "icon": "images/rating30/8.webp",
         "ppd": null,
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "13.17",
+        "webrate": "13.03",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "24.04",
-        "mpr": "2.80",
+        "ppd": "24.02",
+        "mpr": "2.76",
         "source": "myinfo"
       }
     }
