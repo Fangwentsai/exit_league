@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:04:54.411Z",
+  "updatedAt": "2026-12-08T13:05:34.454Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -222,7 +222,7 @@
         "source": "myinfo"
       },
       "承翰": {
-        "card": "你會仰式嗎？",
+        "card": "One9奈奈隊_你會仰式嗎？",
         "cardAtBind": "你會仰式嗎？",
         "cSeq": "2940156",
         "homeShop": "逃生入口 Bar",
@@ -336,10 +336,10 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.39",
+        "webrate": "14.59",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "25.48",
+        "ppd": "25.92",
         "mpr": "3.04",
         "source": "myinfo"
       },
@@ -424,7 +424,7 @@
         "cardAtBind": "晚安鹹蛋",
         "cSeq": "3012905",
         "homeShop": "Jack Bar",
-        "webrate": "6.82",
+        "webrate": "6.75",
         "level": 6,
         "icon": "images/rating30/6.webp",
         "ppd": null,
@@ -437,11 +437,11 @@
         "cardAtBind": "大陰毛癢",
         "cSeq": "1854018",
         "homeShop": "Jack Bar",
-        "webrate": "7.26",
+        "webrate": "7.28",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "16.67",
-        "mpr": "1.83",
+        "ppd": "16.58",
+        "mpr": "1.84",
         "source": "myinfo"
       },
       "小胖": {
@@ -727,10 +727,10 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "13.07",
+        "webrate": "13.04",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "23.87",
+        "ppd": "23.81",
         "mpr": "2.79",
         "source": "myinfo"
       }
