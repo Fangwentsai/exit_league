@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:42:04.265Z",
+  "updatedAt": "2026-12-09T20:42:50.799Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -178,10 +178,10 @@
         "cardAtBind": "☜亞利安☞",
         "cSeq": "2460412",
         "homeShop": "酌燒 串燒酒食",
-        "webrate": "6.33",
+        "webrate": "6.46",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "15.74",
+        "ppd": "15.96",
         "mpr": "1.78",
         "source": "myinfo"
       },
@@ -190,11 +190,11 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.56",
+        "webrate": "8.52",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "18.94",
-        "mpr": "1.98",
+        "ppd": "18.78",
+        "mpr": "2.00",
         "source": "myinfo"
       },
       "阿樂": {
@@ -226,11 +226,11 @@
         "cardAtBind": "你會仰式嗎？",
         "cSeq": "2940156",
         "homeShop": "逃生入口 Bar",
-        "webrate": "10.28",
+        "webrate": "10.29",
         "level": 10,
         "icon": "images/rating30/10.webp",
-        "ppd": "21.40",
-        "mpr": "2.22",
+        "ppd": "21.48",
+        "mpr": "2.21",
         "source": "myinfo"
       },
       "乳來": {
@@ -324,10 +324,10 @@
         "cardAtBind": "本寶寶叫龍飛昀",
         "cSeq": "3033072",
         "homeShop": "NO.5 Bar",
-        "webrate": "13.59",
+        "webrate": "13.94",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "24.79",
+        "ppd": "25.50",
         "mpr": "2.88",
         "source": "myinfo"
       },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.53",
+        "webrate": "14.67",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "25.95",
-        "mpr": "3.01",
+        "ppd": "26.38",
+        "mpr": "2.99",
         "source": "myinfo"
       },
       "宏哥": {
@@ -348,10 +348,10 @@
         "cardAtBind": "矮油這麽帥的混血兒",
         "cSeq": "2686250",
         "homeShop": "NO.5 Bar",
-        "webrate": "10.48",
+        "webrate": "10.51",
         "level": 10,
         "icon": "images/rating30/10.webp",
-        "ppd": "21.29",
+        "ppd": "21.33",
         "mpr": "2.43",
         "source": "myinfo"
       }
@@ -362,11 +362,11 @@
         "cardAtBind": "神奇鳳螺",
         "cSeq": "2407408",
         "homeShop": "VIVI 酒吧",
-        "webrate": "6.91",
+        "webrate": "6.87",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "16.63",
-        "mpr": "1.78",
+        "ppd": "16.60",
+        "mpr": "1.77",
         "source": "myinfo"
       }
     },
@@ -376,10 +376,10 @@
         "cardAtBind": "Jack臭B",
         "cSeq": "2057725",
         "homeShop": "Jack Bar",
-        "webrate": "6.91",
+        "webrate": "6.75",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "16.81",
+        "ppd": "16.55",
         "mpr": "1.74",
         "source": "myinfo"
       },
@@ -412,11 +412,11 @@
         "cardAtBind": "@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@",
         "cSeq": "2883934",
         "homeShop": "Jack Bar",
-        "webrate": "8.47",
+        "webrate": "8.49",
         "level": 8,
         "icon": "images/rating30/8.webp",
         "ppd": "18.88",
-        "mpr": "1.92",
+        "mpr": "1.93",
         "source": "myinfo"
       },
       "念念": {
@@ -713,11 +713,11 @@
         "cardAtBind": "公鏢打帽子",
         "cSeq": "1586585",
         "homeShop": "逃生入口 Bar",
-        "webrate": "12.14",
+        "webrate": "12.15",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "22.66",
-        "mpr": "2.72",
+        "ppd": "22.77",
+        "mpr": "2.70",
         "source": "myinfo"
       }
     },
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "12.71",
+        "webrate": "12.53",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.53",
-        "mpr": "2.72",
+        "ppd": "23.31",
+        "mpr": "2.69",
         "source": "myinfo"
       }
     }
