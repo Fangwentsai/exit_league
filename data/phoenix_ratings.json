@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:09:20.885Z",
+  "updatedAt": "2026-12-09T14:42:04.265Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,11 +43,11 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.59",
+        "webrate": "11.74",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.46",
-        "mpr": "2.50",
+        "ppd": "22.74",
+        "mpr": "2.51",
         "source": "myinfo"
       },
       "慶文": {
@@ -55,11 +55,11 @@
         "cardAtBind": "神奇斑馬螺",
         "cSeq": "2534752",
         "homeShop": "逃生入口 Bar",
-        "webrate": "7.99",
+        "webrate": "7.86",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "18.05",
-        "mpr": "1.94",
+        "ppd": "17.85",
+        "mpr": "1.93",
         "source": "myinfo"
       },
       "阿輔": {
@@ -79,10 +79,10 @@
         "cardAtBind": "喵咪貓貓叫",
         "cSeq": "2780591",
         "homeShop": "GG Bar",
-        "webrate": "9.99",
+        "webrate": "9.91",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "20.17",
+        "ppd": "20.00",
         "mpr": "2.30",
         "source": "myinfo"
       },
@@ -142,11 +142,11 @@
         "cardAtBind": "您好，敝姓周👍👍",
         "cSeq": "2512040",
         "homeShop": "逃生入口 Bar",
-        "webrate": "16.42",
+        "webrate": "16.36",
         "level": 16,
         "icon": "images/rating30/16.webp",
         "ppd": "26.88",
-        "mpr": "3.46",
+        "mpr": "3.44",
         "source": "myinfo"
       },
       "隼": {
@@ -178,10 +178,10 @@
         "cardAtBind": "☜亞利安☞",
         "cSeq": "2460412",
         "homeShop": "酌燒 串燒酒食",
-        "webrate": "6.23",
+        "webrate": "6.33",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "15.58",
+        "ppd": "15.74",
         "mpr": "1.78",
         "source": "myinfo"
       },
@@ -190,11 +190,11 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.67",
+        "webrate": "8.56",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "19.11",
-        "mpr": "1.99",
+        "ppd": "18.94",
+        "mpr": "1.98",
         "source": "myinfo"
       },
       "阿樂": {
@@ -298,11 +298,11 @@
         "cardAtBind": "逃生入口-啊！廷欸",
         "cSeq": "2547679",
         "homeShop": "逃生入口 Bar",
-        "webrate": "23.06",
+        "webrate": "23.05",
         "level": 23,
         "icon": "images/rating30/23.webp",
-        "ppd": "35.67",
-        "mpr": "4.67",
+        "ppd": "35.71",
+        "mpr": "4.66",
         "source": "myinfo"
       },
       "小喬": {
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.64",
+        "webrate": "14.53",
         "level": 14,
         "icon": "images/rating30/14.webp",
         "ppd": "25.95",
-        "mpr": "3.05",
+        "mpr": "3.01",
         "source": "myinfo"
       },
       "宏哥": {
@@ -362,11 +362,11 @@
         "cardAtBind": "神奇鳳螺",
         "cSeq": "2407408",
         "homeShop": "VIVI 酒吧",
-        "webrate": "6.97",
+        "webrate": "6.91",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "16.71",
-        "mpr": "1.79",
+        "ppd": "16.63",
+        "mpr": "1.78",
         "source": "myinfo"
       }
     },
@@ -487,7 +487,7 @@
         "cardAtBind": "Jack氵交劉在裡面",
         "cSeq": "3029231",
         "homeShop": "Super Darts 2-Phoenix Dart 新北永和旗艦48店",
-        "webrate": "9.88",
+        "webrate": "9.28",
         "level": 9,
         "icon": "images/rating30/9.webp",
         "ppd": null,
@@ -552,11 +552,11 @@
         "cardAtBind": "Jack瘋狗",
         "cSeq": "2293486",
         "homeShop": "Jack Bar",
-        "webrate": "14.67",
+        "webrate": "14.50",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.30",
-        "mpr": "2.96",
+        "ppd": "26.01",
+        "mpr": "2.94",
         "source": "myinfo"
       },
       "阿翰": {
@@ -564,11 +564,11 @@
         "cardAtBind": "阿翰",
         "cSeq": "2887184",
         "homeShop": "Jack Bar",
-        "webrate": "9.34",
+        "webrate": "9.60",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.49",
-        "mpr": "2.22",
+        "ppd": "19.61",
+        "mpr": "2.32",
         "source": "myinfo"
       },
       "霸告": {
@@ -650,7 +650,7 @@
         "cardAtBind": "大冰奶",
         "cSeq": "3074156",
         "homeShop": "Jack Bar",
-        "webrate": "7.44",
+        "webrate": "7.45",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
@@ -663,10 +663,10 @@
         "cardAtBind": "青楓",
         "cSeq": "2895275",
         "homeShop": "Jack Bar",
-        "webrate": "9.77",
+        "webrate": "9.57",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.06",
+        "ppd": "18.72",
         "mpr": "2.62",
         "source": "myinfo"
       },
