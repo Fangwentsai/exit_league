@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:42:50.799Z",
+  "updatedAt": "2026-12-10T16:45:41.260Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,11 +43,11 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.74",
+        "webrate": "11.84",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.74",
-        "mpr": "2.51",
+        "ppd": "22.63",
+        "mpr": "2.56",
         "source": "myinfo"
       },
       "慶文": {
@@ -130,11 +130,11 @@
         "cardAtBind": "逃生入口 LUCAS",
         "cSeq": "2448246",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.66",
+        "webrate": "8.75",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "19.40",
-        "mpr": "1.94",
+        "ppd": "19.53",
+        "mpr": "1.95",
         "source": "myinfo"
       },
       "小倫": {
@@ -142,11 +142,11 @@
         "cardAtBind": "您好，敝姓周👍👍",
         "cSeq": "2512040",
         "homeShop": "逃生入口 Bar",
-        "webrate": "16.36",
+        "webrate": "16.42",
         "level": 16,
         "icon": "images/rating30/16.webp",
-        "ppd": "26.88",
-        "mpr": "3.44",
+        "ppd": "26.80",
+        "mpr": "3.47",
         "source": "myinfo"
       },
       "隼": {
@@ -190,11 +190,11 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "8.52",
+        "webrate": "8.84",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "18.78",
-        "mpr": "2.00",
+        "ppd": "19.15",
+        "mpr": "2.06",
         "source": "myinfo"
       },
       "阿樂": {
@@ -274,11 +274,11 @@
         "cardAtBind": "阿誠",
         "cSeq": "2872166",
         "homeShop": "逃生入口 Bar",
-        "webrate": "12.23",
+        "webrate": "12.31",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.53",
-        "mpr": "2.56",
+        "ppd": "23.50",
+        "mpr": "2.59",
         "source": "myinfo"
       },
       "潘潘": {
@@ -298,11 +298,11 @@
         "cardAtBind": "逃生入口-啊！廷欸",
         "cSeq": "2547679",
         "homeShop": "逃生入口 Bar",
-        "webrate": "23.05",
-        "level": 23,
-        "icon": "images/rating30/23.webp",
+        "webrate": "22.97",
+        "level": 22,
+        "icon": "images/rating30/22.webp",
         "ppd": "35.71",
-        "mpr": "4.66",
+        "mpr": "4.63",
         "source": "myinfo"
       },
       "小喬": {
@@ -310,11 +310,11 @@
         "cardAtBind": "小喬",
         "cSeq": "2946822",
         "homeShop": "逃生入口 Bar",
-        "webrate": "12.05",
+        "webrate": "12.08",
         "level": 12,
         "icon": "images/rating30/12.webp",
         "ppd": "22.81",
-        "mpr": "2.59",
+        "mpr": "2.60",
         "source": "myinfo"
       }
     },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.67",
+        "webrate": "14.58",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.38",
-        "mpr": "2.99",
+        "ppd": "26.13",
+        "mpr": "3.00",
         "source": "myinfo"
       },
       "宏哥": {
@@ -487,9 +487,9 @@
         "cardAtBind": "Jack氵交劉在裡面",
         "cSeq": "3029231",
         "homeShop": "Super Darts 2-Phoenix Dart 新北永和旗艦48店",
-        "webrate": "9.28",
-        "level": 9,
-        "icon": "images/rating30/9.webp",
+        "webrate": "8.88",
+        "level": 8,
+        "icon": "images/rating30/8.webp",
         "ppd": null,
         "mpr": null,
         "profileHidden": true,
@@ -589,10 +589,10 @@
         "cardAtBind": "E6孤獨傲鷹",
         "cSeq": "2835876",
         "homeShop": "Jack Bar",
-        "webrate": "12.02",
+        "webrate": "12.09",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "22.80",
+        "ppd": "22.94",
         "mpr": "2.66",
         "source": "myinfo"
       },
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "12.53",
+        "webrate": "12.54",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.31",
-        "mpr": "2.69",
+        "ppd": "23.27",
+        "mpr": "2.70",
         "source": "myinfo"
       }
     }
