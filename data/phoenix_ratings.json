@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T21:59:06.075Z",
+  "updatedAt": "2026-12-13T15:53:20.275Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,10 +43,10 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "12.05",
+        "webrate": "12.03",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "22.70",
+        "ppd": "22.67",
         "mpr": "2.62",
         "source": "myinfo"
       },
@@ -91,11 +91,11 @@
         "cardAtBind": "廢物小姐",
         "cSeq": "2858329",
         "homeShop": "逃生入口 Bar",
-        "webrate": "7.32",
+        "webrate": "7.47",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "17.31",
-        "mpr": "1.81",
+        "ppd": "17.53",
+        "mpr": "1.82",
         "source": "myinfo"
       },
       "小宇": {
@@ -115,7 +115,7 @@
         "cardAtBind": "蘋什麼",
         "cSeq": "3030769",
         "homeShop": "鈴洛奇冷飲室",
-        "webrate": "6.65",
+        "webrate": "6.74",
         "level": 6,
         "icon": "images/rating30/6.webp",
         "ppd": null,
@@ -324,10 +324,10 @@
         "cardAtBind": "本寶寶叫龍飛昀",
         "cSeq": "3033072",
         "homeShop": "NO.5 Bar",
-        "webrate": "13.96",
+        "webrate": "13.86",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "25.38",
+        "ppd": "25.19",
         "mpr": "2.91",
         "source": "myinfo"
       },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "13.98",
-        "level": 13,
-        "icon": "images/rating30/13.webp",
-        "ppd": "25.40",
-        "mpr": "2.90",
+        "webrate": "14.90",
+        "level": 14,
+        "icon": "images/rating30/14.webp",
+        "ppd": "25.67",
+        "mpr": "3.19",
         "source": "myinfo"
       },
       "宏哥": {
@@ -452,8 +452,8 @@
         "webrate": "8.09",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "17.95",
-        "mpr": "2.02",
+        "ppd": "18.06",
+        "mpr": "1.99",
         "source": "myinfo"
       },
       "小琪": {
@@ -487,9 +487,9 @@
         "cardAtBind": "Jack氵交劉在裡面",
         "cSeq": "3029231",
         "homeShop": "Super Darts 2-Phoenix Dart 新北永和旗艦48店",
-        "webrate": "8.97",
-        "level": 8,
-        "icon": "images/rating30/8.webp",
+        "webrate": "9.16",
+        "level": 9,
+        "icon": "images/rating30/9.webp",
         "ppd": null,
         "mpr": null,
         "profileHidden": true,
@@ -675,7 +675,7 @@
         "cardAtBind": "打標靠賽",
         "cSeq": "3020436",
         "homeShop": "Jack Bar",
-        "webrate": "7.84",
+        "webrate": "7.80",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
