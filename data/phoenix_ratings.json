@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:32:57.824Z",
+  "updatedAt": "2026-12-16T13:24:44.417Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,10 +43,10 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.52",
+        "webrate": "11.49",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.23",
+        "ppd": "22.16",
         "mpr": "2.51",
         "source": "myinfo"
       },
@@ -190,10 +190,10 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "9.14",
+        "webrate": "9.15",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.60",
+        "ppd": "19.63",
         "mpr": "2.09",
         "source": "myinfo"
       },
@@ -638,10 +638,10 @@
         "cardAtBind": "地獄專員-阿瑞",
         "cSeq": "2767928",
         "homeShop": "NO.5 Bar",
-        "webrate": "13.75",
+        "webrate": "13.49",
         "level": 13,
         "icon": "images/rating30/13.webp",
-        "ppd": "25.10",
+        "ppd": "24.61",
         "mpr": "2.91",
         "source": "myinfo"
       },
