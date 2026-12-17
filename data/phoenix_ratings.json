@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T08:20:21.231Z",
+  "updatedAt": "2026-12-17T12:53:01.665Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,10 +43,10 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.25",
+        "webrate": "11.24",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "21.67",
+        "ppd": "21.64",
         "mpr": "2.50",
         "source": "myinfo"
       },
@@ -166,11 +166,11 @@
         "cardAtBind": "Mimo",
         "cSeq": "2893078",
         "homeShop": "中原客棧",
-        "webrate": "10.88",
-        "level": 10,
-        "icon": "images/rating30/10.webp",
-        "ppd": "20.98",
-        "mpr": "2.61",
+        "webrate": "11.00",
+        "level": 11,
+        "icon": "images/rating30/11.webp",
+        "ppd": "21.09",
+        "mpr": "2.64",
         "source": "myinfo"
       },
       "Linda": {
