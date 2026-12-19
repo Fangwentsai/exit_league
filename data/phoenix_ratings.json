@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:47:19.022Z",
+  "updatedAt": "2026-12-19T11:54:37.881Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -166,10 +166,10 @@
         "cardAtBind": "Mimo",
         "cSeq": "2893078",
         "homeShop": "中原客棧",
-        "webrate": "11.06",
+        "webrate": "11.18",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "21.36",
+        "ppd": "21.57",
         "mpr": "2.59",
         "source": "myinfo"
       },
