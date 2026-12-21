@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:46:05.484Z",
+  "updatedAt": "2026-12-21T14:58:37.245Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -19,10 +19,10 @@
         "cardAtBind": "逃生入口 Jesse",
         "cSeq": "2397883",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.68",
+        "webrate": "11.51",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.68",
+        "ppd": "22.34",
         "mpr": "2.52",
         "source": "myinfo"
       },
@@ -91,10 +91,10 @@
         "cardAtBind": "廢物小姐",
         "cSeq": "2858329",
         "homeShop": "逃生入口 Bar",
-        "webrate": "7.37",
+        "webrate": "7.40",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "17.33",
+        "ppd": "17.38",
         "mpr": "1.83",
         "source": "myinfo"
       },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.87",
-        "level": 14,
-        "icon": "images/rating30/14.webp",
+        "webrate": "15.01",
+        "level": 15,
+        "icon": "images/rating30/15.webp",
         "ppd": "25.65",
-        "mpr": "3.18",
+        "mpr": "3.23",
         "source": "myinfo"
       },
       "宏哥": {
@@ -424,7 +424,7 @@
         "cardAtBind": "晚安鹹蛋",
         "cSeq": "3012905",
         "homeShop": "Jack Bar",
-        "webrate": "6.77",
+        "webrate": "6.81",
         "level": 6,
         "icon": "images/rating30/6.webp",
         "ppd": null,
@@ -474,7 +474,7 @@
         "cardAtBind": "老是掉東西",
         "cSeq": "3068056",
         "homeShop": "Jack Bar",
-        "webrate": "7.23",
+        "webrate": "7.14",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "12.68",
+        "webrate": "12.62",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.74",
-        "mpr": "2.68",
+        "ppd": "23.53",
+        "mpr": "2.69",
         "source": "myinfo"
       }
     }
