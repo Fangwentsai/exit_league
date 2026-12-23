@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:42:05.693Z",
+  "updatedAt": "2026-12-23T13:36:48.691Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -166,10 +166,10 @@
         "cardAtBind": "Mimo",
         "cSeq": "2893078",
         "homeShop": "中原客棧",
-        "webrate": "11.55",
+        "webrate": "11.61",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.15",
+        "ppd": "22.27",
         "mpr": "2.62",
         "source": "myinfo"
       },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "15.01",
+        "webrate": "15.09",
         "level": 15,
         "icon": "images/rating30/15.webp",
-        "ppd": "25.65",
-        "mpr": "3.23",
+        "ppd": "25.86",
+        "mpr": "3.22",
         "source": "myinfo"
       },
       "宏哥": {
