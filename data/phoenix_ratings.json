@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:42:25.463Z",
+  "updatedAt": "2026-12-27T13:02:42.013Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -43,10 +43,10 @@
         "cardAtBind": "逃生入口 禁區狂仁",
         "cSeq": "2880721",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.93",
-        "level": 11,
-        "icon": "images/rating30/11.webp",
-        "ppd": "22.77",
+        "webrate": "12.02",
+        "level": 12,
+        "icon": "images/rating30/12.webp",
+        "ppd": "22.99",
         "mpr": "2.57",
         "source": "myinfo"
       },
@@ -336,11 +336,11 @@
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
         "homeShop": "NO.5 Bar",
-        "webrate": "15.95",
-        "level": 15,
-        "icon": "images/rating30/15.webp",
-        "ppd": "27.59",
-        "mpr": "3.26",
+        "webrate": "16.41",
+        "level": 16,
+        "icon": "images/rating30/16.webp",
+        "ppd": "28.25",
+        "mpr": "3.32",
         "source": "myinfo"
       },
       "宏哥": {
@@ -589,11 +589,11 @@
         "cardAtBind": "E6孤獨傲鷹",
         "cSeq": "2835876",
         "homeShop": "Jack Bar",
-        "webrate": "12.36",
+        "webrate": "12.22",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.17",
-        "mpr": "2.73",
+        "ppd": "22.98",
+        "mpr": "2.71",
         "source": "myinfo"
       },
       "小虎": {
