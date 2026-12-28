@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T09:41:38.299Z",
+  "updatedAt": "2026-12-28T16:24:27.120Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -274,10 +274,10 @@
         "cardAtBind": "阿誠",
         "cSeq": "2872166",
         "homeShop": "逃生入口 Bar",
-        "webrate": "12.10",
+        "webrate": "12.05",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.30",
+        "ppd": "23.17",
         "mpr": "2.55",
         "source": "myinfo"
       },
@@ -348,10 +348,10 @@
         "cardAtBind": "矮油這麽帥的混血兒",
         "cSeq": "2686250",
         "homeShop": "NO.5 Bar",
-        "webrate": "11.48",
+        "webrate": "11.55",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "22.64",
+        "ppd": "22.75",
         "mpr": "2.49",
         "source": "myinfo"
       }
@@ -487,9 +487,9 @@
         "cardAtBind": "Jack氵交劉在裡面",
         "cSeq": "3029231",
         "homeShop": "Super Darts 2-Phoenix Dart 新北永和旗艦48店",
-        "webrate": "9.65",
-        "level": 9,
-        "icon": "images/rating30/9.webp",
+        "webrate": "10.24",
+        "level": 10,
+        "icon": "images/rating30/10.webp",
         "ppd": null,
         "mpr": null,
         "profileHidden": true,
@@ -589,11 +589,11 @@
         "cardAtBind": "E6孤獨傲鷹",
         "cSeq": "2835876",
         "homeShop": "Jack Bar",
-        "webrate": "12.34",
+        "webrate": "12.52",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.08",
-        "mpr": "2.74",
+        "ppd": "23.38",
+        "mpr": "2.75",
         "source": "myinfo"
       },
       "小虎": {
@@ -601,10 +601,10 @@
         "cardAtBind": "今晚打老虎",
         "cSeq": "2783625",
         "homeShop": "Jack Bar",
-        "webrate": "7.60",
+        "webrate": "7.57",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "17.60",
+        "ppd": "17.55",
         "mpr": "1.87",
         "source": "myinfo"
       },
@@ -675,7 +675,7 @@
         "cardAtBind": "打標靠賽",
         "cSeq": "3020436",
         "homeShop": "Jack Bar",
-        "webrate": "7.61",
+        "webrate": "7.49",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
@@ -727,11 +727,11 @@
         "cardAtBind": "匪類里長-小野爺爺",
         "cSeq": "3030807",
         "homeShop": "R8 串燒 Metro Bar",
-        "webrate": "12.63",
+        "webrate": "12.64",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.92",
-        "mpr": "2.64",
+        "ppd": "24.02",
+        "mpr": "2.63",
         "source": "myinfo"
       }
     }
