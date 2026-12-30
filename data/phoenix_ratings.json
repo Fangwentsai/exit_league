@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:14:13.250Z",
+  "updatedAt": "2026-12-30T14:07:51.060Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -324,10 +324,10 @@
         "cardAtBind": "本寶寶叫龍飛昀",
         "cSeq": "3033072",
         "homeShop": "NO.5 Bar",
-        "webrate": "14.48",
+        "webrate": "14.49",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.28",
+        "ppd": "26.29",
         "mpr": "2.95",
         "source": "myinfo"
       },
