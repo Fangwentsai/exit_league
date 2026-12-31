@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:18:09.635Z",
+  "updatedAt": "2026-12-31T14:21:44.831Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -19,11 +19,11 @@
         "cardAtBind": "逃生入口 Jesse",
         "cSeq": "2397883",
         "homeShop": "逃生入口 Bar",
-        "webrate": "10.92",
+        "webrate": "10.83",
         "level": 10,
         "icon": "images/rating30/10.webp",
-        "ppd": "21.48",
-        "mpr": "2.45",
+        "ppd": "21.43",
+        "mpr": "2.42",
         "source": "myinfo"
       },
       "阿堯": {
@@ -178,11 +178,11 @@
         "cardAtBind": "☜亞利安☞",
         "cSeq": "2460412",
         "homeShop": "酌燒 串燒酒食",
-        "webrate": "5.57",
+        "webrate": "5.64",
         "level": 5,
         "icon": "images/rating30/5.webp",
-        "ppd": "14.66",
-        "mpr": "1.72",
+        "ppd": "14.72",
+        "mpr": "1.74",
         "source": "myinfo"
       },
       "Molly": {
@@ -193,7 +193,7 @@
         "webrate": "9.77",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "20.12",
+        "ppd": "20.10",
         "mpr": "2.26",
         "source": "myinfo"
       },
@@ -589,11 +589,11 @@
         "cardAtBind": "E6孤獨傲鷹",
         "cSeq": "2835876",
         "homeShop": "Jack Bar",
-        "webrate": "12.52",
+        "webrate": "12.68",
         "level": 12,
         "icon": "images/rating30/12.webp",
-        "ppd": "23.42",
-        "mpr": "2.74",
+        "ppd": "23.66",
+        "mpr": "2.76",
         "source": "myinfo"
       },
       "小虎": {
