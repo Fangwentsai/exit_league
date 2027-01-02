@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:51:46.123Z",
+  "updatedAt": "2027-01-02T09:00:45.709Z",
   "teams": {
     "酒空組": {
       "Sandy": {
@@ -115,7 +115,7 @@
         "cardAtBind": "蘋什麼",
         "cSeq": "3030769",
         "homeShop": "鈴洛奇冷飲室",
-        "webrate": "7.36",
+        "webrate": "7.34",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
@@ -130,11 +130,11 @@
         "cardAtBind": "逃生入口 LUCAS",
         "cSeq": "2448246",
         "homeShop": "逃生入口 Bar",
-        "webrate": "7.92",
+        "webrate": "7.82",
         "level": 7,
         "icon": "images/rating30/7.webp",
-        "ppd": "18.06",
-        "mpr": "1.90",
+        "ppd": "17.90",
+        "mpr": "1.89",
         "source": "myinfo"
       },
       "小倫": {
@@ -154,11 +154,11 @@
         "cardAtBind": "嘎嗶牠爹 阿隼",
         "cSeq": "2616272",
         "homeShop": "逃生入口 Bar",
-        "webrate": "11.94",
+        "webrate": "11.70",
         "level": 11,
         "icon": "images/rating30/11.webp",
-        "ppd": "23.55",
-        "mpr": "2.46",
+        "ppd": "23.25",
+        "mpr": "2.42",
         "source": "myinfo"
       },
       "Mimo": {
@@ -190,11 +190,11 @@
         "cardAtBind": "Molly",
         "cSeq": "2871811",
         "homeShop": "逃生入口 Bar",
-        "webrate": "9.68",
+        "webrate": "9.73",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "19.95",
-        "mpr": "2.26",
+        "ppd": "20.21",
+        "mpr": "2.22",
         "source": "myinfo"
       },
       "阿樂": {
@@ -335,12 +335,12 @@
         "card": "根本亂騎",
         "cardAtBind": "OMG是小齊",
         "cSeq": "3033087",
-        "homeShop": "NO.5 Bar",
-        "webrate": "16.99",
+        "homeShop": "喉嚨借過餐酒館",
+        "webrate": "16.67",
         "level": 16,
         "icon": "images/rating30/16.webp",
-        "ppd": "29.17",
-        "mpr": "3.39",
+        "ppd": "28.67",
+        "mpr": "3.35",
         "source": "myinfo"
       },
       "宏哥": {
@@ -376,10 +376,10 @@
         "cardAtBind": "Jack臭B",
         "cSeq": "2057725",
         "homeShop": "Jack Bar",
-        "webrate": "6.48",
+        "webrate": "6.44",
         "level": 6,
         "icon": "images/rating30/6.webp",
-        "ppd": "16.10",
+        "ppd": "16.05",
         "mpr": "1.74",
         "source": "myinfo"
       },
@@ -388,11 +388,11 @@
         "cardAtBind": "Jack噴氵交火龍上線嘍~*",
         "cSeq": "2584609",
         "homeShop": "Jack Bar",
-        "webrate": "9.76",
+        "webrate": "9.90",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "20.09",
-        "mpr": "2.25",
+        "ppd": "20.56",
+        "mpr": "2.21",
         "source": "myinfo"
       },
       "老師": {
@@ -449,11 +449,11 @@
         "cardAtBind": "Jack台柱 皮卡起秋",
         "cSeq": "2790582",
         "homeShop": "Jack Bar",
-        "webrate": "8.10",
+        "webrate": "8.08",
         "level": 8,
         "icon": "images/rating30/8.webp",
-        "ppd": "18.11",
-        "mpr": "1.98",
+        "ppd": "18.10",
+        "mpr": "1.97",
         "source": "myinfo"
       },
       "小琪": {
@@ -552,10 +552,10 @@
         "cardAtBind": "Jack瘋狗",
         "cSeq": "2293486",
         "homeShop": "Jack Bar",
-        "webrate": "14.72",
+        "webrate": "14.91",
         "level": 14,
         "icon": "images/rating30/14.webp",
-        "ppd": "26.56",
+        "ppd": "27.15",
         "mpr": "2.95",
         "source": "myinfo"
       },
@@ -613,11 +613,11 @@
         "cardAtBind": "TERRY",
         "cSeq": "2191560",
         "homeShop": "Jack Bar",
-        "webrate": "9.76",
+        "webrate": "9.84",
         "level": 9,
         "icon": "images/rating30/9.webp",
-        "ppd": "20.04",
-        "mpr": "2.28",
+        "ppd": "20.15",
+        "mpr": "2.29",
         "source": "myinfo"
       },
       "九紋龍": {
@@ -650,7 +650,7 @@
         "cardAtBind": "大冰奶",
         "cSeq": "3074156",
         "homeShop": "Jack Bar",
-        "webrate": "7.63",
+        "webrate": "7.57",
         "level": 7,
         "icon": "images/rating30/7.webp",
         "ppd": null,
